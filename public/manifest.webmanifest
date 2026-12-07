@@ -1,0 +1,25 @@
+
+{
+  "id": "./",
+  "name": "LAIT STUDIOS",
+  "short_name": "LAIT",
+  "description": "Estudio creativo especializado en diseño visual, edición fotográfica, modelado y animación 3D, desarrollo PWA y análisis de datos.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#10091f",
+  "background_color": "#0b0713",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

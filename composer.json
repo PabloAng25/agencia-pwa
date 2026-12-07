@@ -1,0 +1,19 @@
+
+{
+  "name": "agencia-visual/pwa-marketing",
+  "description": "PWA de agencia creativa especializada en edicion fotografica y animacion 3D, con funcionamiento offline, almacenamiento local y notificaciones Web Push mediante PHP.",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "ext-curl": "*",
+    "ext-mbstring": "*",
+    "ext-openssl": "*",
+    "minishlink/web-push": "^11.0",
+    "guzzlehttp/guzzle": "^7.9"
+  },
+  "config": {
+    "allow-plugins": {
+      "php-http/discovery": true
+    }
+  }
+}
